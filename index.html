@@ -4,23 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Foto Bata Leskovac | Profesionalni Fotograf</title>
-    <meta name="description" content="Foto Bata Leskovac - profesionalna fotografija. Venčanja, krštenja, rođendani, portreti. Zakažite termin.">
+    <meta name="description" content="Profesionalno fotografisanje i snimanje: Venčanja, mature, rođendani. Leskovac.">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts -->
+    <!-- Google Fonts: Inter za čist tekst, Playfair za elegantne naslove, i kurziv za logo -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <!-- NAVIGACIJA -->
     <header class="header">
         <div class="container header-inner">
-            <a href="#" class="logo">Foto Bata <span>Leskovac</span></a>
+            <a href="#" class="logo-script">Foto Bata</a>
             <nav class="nav">
                 <a href="#pocetna">Početna</a>
-                <a href="#o-nama">O nama</a>
                 <a href="#portfolio">Portfolio</a>
                 <a href="#usluge">Usluge</a>
                 <a href="#kontakt">Kontakt</a>
@@ -29,119 +28,96 @@
         </div>
     </header>
 
-    <!-- HERO SEKCIJA -->
+    <!-- HERO (Glavni deo) -->
     <section class="hero" id="pocetna">
-        <div class="hero-overlay"></div>
-        <div class="hero-content container">
-            <span class="hero-subtitle">Profesionalna fotografija u Leskovcu</span>
-            <h1>Čuvamo vaše najlepše trenutke</h1>
-            <p>Venčanja, krštenja, rođendani i portreti. Svaka slika je priča za sebe, ispričana sa ljubavlju i pažnjom.</p>
-            <a href="#kontakt" class="btn">Zakažite termin</a>
-        </div>
-    </section>
+        <div class="container hero-content">
+            <div class="profile-header">
+                <!-- Zameni ovaj placeholder svojom profilnom slikom (logo) -->
+                <div class="profile-pic">
+                    <img src="https://placehold.co/150x150/ffffff/000000?text=Logo" alt="Foto Bata Logo">
+                </div>
+                <div class="profile-info">
+                    <h1 class="username">fotobataleskovac <span class="verified">✓</span></h1>
+                    <div class="stats">
+                        <span><strong>70</strong> objava</span>
+                        <span><strong>984</strong> pratilaca</span>
+                        <span><strong>818</strong> praćenih</span>
+                    </div>
+                    <div class="bio">
+                        <h2 class="name">Foto Bata Leskovac</h2>
+                        <p class="category">Photographer</p>
+                        <p>Profesionalno Fotografisanje i Snimanje<br>Venčanja, Mature, Rođendana... 📸 🎥 🎞️</p>
+                        <p>Brojevi telefona: <a href="tel:+381640201111">064 020 1111</a></p>
+                        <p>📍 Foto Bata, Leskovac</p>
+                    </div>
+                    <div class="profile-actions">
+                        <a href="#kontakt" class="btn btn-primary">Zakaži termin</a>
+                        <a href="https://maps.app.goo.gl/6ftbtisEaMV3FqXf7" target="_blank" class="btn btn-secondary">Lokacija</a>
+                    </div>
+                </div>
+            </div>
 
-    <!-- O NAMA / STATISTIKA -->
-    <section class="section about" id="o-nama">
-        <div class="container text-center">
-            <h2 class="section-title">O nama</h2>
-            <p class="section-desc">Foto Bata Leskovac je sinonim za kvalitet, pouzdanost i emotivne fotografije. Godinama unazad, naši klijenti nam poveravaju svoje najvažnije trenutke.</p>
-            
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <span class="stat-number">20+</span>
-                    <span class="stat-label">Godina iskustva</span>
+            <!-- Highlights (Kružići ispod profila) -->
+            <div class="highlights">
+                <div class="highlight-item">
+                    <div class="highlight-circle"><span>📸</span></div>
+                    <p>Venčanja</p>
                 </div>
-                <div class="stat-item">
-                    <span class="stat-number">1000+</span>
-                    <span class="stat-label">Uspešnih proslava</span>
+                <div class="highlight-item">
+                    <div class="highlight-circle"><span>🎓</span></div>
+                    <p>Mature</p>
                 </div>
-                <div class="stat-item">
-                    <span class="stat-number">500+</span>
-                    <span class="stat-label">Venčanja</span>
+                <div class="highlight-item">
+                    <div class="highlight-circle"><span>🎉</span></div>
+                    <p>Rođendani</p>
                 </div>
-                <div class="stat-item">
-                    <span class="stat-number">300+</span>
-                    <span class="stat-label">Krštenja</span>
+                <div class="highlight-item">
+                    <div class="highlight-circle"><span>👤</span></div>
+                    <p>Portreti</p>
+                </div>
+                <div class="highlight-item">
+                    <div class="highlight-circle"><span>📷</span></div>
+                    <p>Pictures</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- PORTFOLIO -->
+    <!-- PORTFOLIO GRID -->
     <section class="section portfolio" id="portfolio">
-        <div class="container text-center">
-            <h2 class="section-title">Naš Portfolio</h2>
-            <p class="section-desc">Izdvajamo neke od najlepših trenutaka koje smo ovekovečili.</p>
+        <div class="container">
+            <div class="tabs">
+                <span class="tab active">OBJAVE</span>
+            </div>
             
-            <!-- Ovde ćeš kasnije zameniti placeholder slike svojim fotografijama -->
-            <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="https://placehold.co/600x600/2c2c2c/e0e0e0?text=Venčanja" alt="Venčanja">
-                </div>
-                <div class="gallery-item">
-                    <img src="https://placehold.co/600x600/3a3a3a/e0e0e0?text=Portreti" alt="Portreti">
-                </div>
-                <div class="gallery-item">
-                    <img src="https://placehold.co/600x600/484848/e0e0e0?text=Krštenja" alt="Krštenja">
-                </div>
-                <div class="gallery-item">
-                    <img src="https://placehold.co/600x600/565656/e0e0e0?text=Rođendani" alt="Rođendani">
-                </div>
-                <div class="gallery-item">
-                    <img src="https://placehold.co/600x600/646464/e0e0e0?text=Porodica" alt="Porodica">
-                </div>
-                <div class="gallery-item">
-                    <img src="https://placehold.co/600x600/727272/e0e0e0?text=Ljubav" alt="Ljubav">
-                </div>
+            <div class="grid-gallery">
+                <!-- Kasnije zameni src sa svojim slikama, npr: src="images/vencanje1.jpg" -->
+                <div class="grid-item"><img src="https://placehold.co/600x600/262626/ffffff?text=Venčanje" alt="Venčanje"></div>
+                <div class="grid-item"><img src="https://placehold.co/600x600/1c1c1c/ffffff?text=Portret" alt="Portret"></div>
+                <div class="grid-item"><img src="https://placehold.co/600x600/333333/ffffff?text=Matura" alt="Matura"></div>
+                <div class="grid-item"><img src="https://placehold.co/600x600/111111/ffffff?text=Rođendan" alt="Rođendan"></div>
+                <div class="grid-item"><img src="https://placehold.co/600x600/2c2c2c/ffffff?text=Detalji" alt="Detalji"></div>
+                <div class="grid-item"><img src="https://placehold.co/600x600/3a3a3a/ffffff?text=Iza+Kulisa" alt="Iza kulisa"></div>
             </div>
         </div>
     </section>
 
     <!-- USLUGE -->
     <section class="section services" id="usluge">
-        <div class="container text-center">
-            <h2 class="section-title">Naše Usluge</h2>
-            <p class="section-desc">Prilagođavamo se vašim željama i potrebama, kako bismo stvorili savršenu uspomenu.</p>
-            
+        <div class="container">
+            <h2 class="section-title">Profesionalne Usluge</h2>
             <div class="services-grid">
                 <div class="service-card">
                     <h3>Venčanja</h3>
-                    <p>Celodnevno praćenje vašeg najlepšeg dana, od priprema do prvog plesa. Diskretno i profesionalno.</p>
+                    <p>Celodnevno fotografisanje i snimanje. Od priprema do zadnjeg plesa, beležimo svaku emociju.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Krštenja</h3>
-                    <p>Ovekovečite duhovni i emotivni trenutak krštenja vašeg deteta u najlepšem svetlu.</p>
+                    <h3>Mature</h3>
+                    <p>Profesionalni portreti i grupne fotografije za maturante. Dolazak na lokaciju po dogovoru.</p>
                 </div>
                 <div class="service-card">
                     <h3>Rođendani</h3>
-                    <p>Dečiji rođendani puni radosti i smeha, kao i proslave za odrasle – uhvatite svaku emociju.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Portreti</h3>
-                    <p>Studijski i outdoor portreti koji ističu vašu ličnost, bilo da su za lične ili poslovne potrebe.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- RECENZIJE -->
-    <section class="section testimonials">
-        <div class="container text-center">
-            <h2 class="section-title">Reči naših klijenata</h2>
-            <p class="section-desc">Poverenje koje gradimo godinama.</p>
-            
-            <div class="testimonials-slider" id="testimonialSlider">
-                <div class="testimonial-card active">
-                    <p>"Slike sa našeg venčanja su prosto savršene! Uhvatili ste svaki poseban trenutak i iskrenu emociju. Toplo preporučujemo!"</p>
-                    <span class="testimonial-author">— Jelena i Miloš, mladenci</span>
-                </div>
-                <div class="testimonial-card">
-                    <p>"Fotografisanje dečijeg rođendana je prošlo besprekorno. Deca su bila opuštena, a mi imamo divne uspomene za ceo život."</p>
-                    <span class="testimonial-author">— Porodica Jovanović</span>
-                </div>
-                <div class="testimonial-card">
-                    <p>"Profesionalizam na najvišem nivou. Slike su isporučene na vreme, izuzetnog kvaliteta. Sigurno ćemo sarađivati ponovo!"</p>
-                    <span class="testimonial-author">— Ana Marić, zadovoljna klijentkinja</span>
+                    <p>Dečije proslave, punoletstva i rođendani. Uhvatite radost i smeh u najboljem svetlu.</p>
                 </div>
             </div>
         </div>
@@ -150,30 +126,25 @@
     <!-- KONTAKT -->
     <section class="section contact" id="kontakt">
         <div class="container">
-            <div class="text-center">
-                <h2 class="section-title">Kontaktirajte nas</h2>
-                <p class="section-desc">Tu smo za sva vaša pitanja i zakazivanje termina.</p>
-            </div>
-            
+            <h2 class="section-title">Kontaktirajte nas</h2>
             <div class="contact-wrapper">
                 <div class="contact-info">
-                    <div class="info-item">
-                        <span class="info-label">Mobini telefon</span>
-                        <a href="tel:+381640201111" class="info-value">064 020 1111</a>
-                    </div>
-                    <div class="info-item">
-                        <span class="info-label">Fiksni telefon</span>
-                        <a href="tel:+38116601607" class="info-value">016 601 607</a>
-                    </div>
-                    <div class="info-item">
-                        <span class="info-label">Adresa</span>
-                        <span class="info-value">Bulevar Oslobođenja Bb, Leskovac</span>
-                    </div>
-                    <div class="info-item map-link-item">
-                        <a href="https://maps.app.goo.gl/6ftbtisEaMV3FqXf7" target="_blank" rel="noopener" class="btn btn-outline">Pogledaj na mapi</a>
-                    </div>
+                    <p class="contact-item">
+                        <span class="label">Mobilni:</span>
+                        <a href="tel:+381640201111">064 020 1111</a>
+                    </p>
+                    <p class="contact-item">
+                        <span class="label">Fiksni:</span>
+                        <a href="tel:+38116601607">016 601 607</a>
+                    </p>
+                    <p class="contact-item">
+                        <span class="label">Adresa:</span>
+                        <span>Bulevar Oslobođenja Bb, Leskovac</span>
+                    </p>
+                    <p class="contact-item">
+                        <a href="https://maps.app.goo.gl/6ftbtisEaMV3FqXf7" target="_blank" class="btn btn-primary mt-20">Otvori u Google Mapama</a>
+                    </p>
                 </div>
-                
                 <div class="contact-map">
                     <iframe 
                         src="https://maps.google.com/maps?q=Bulevar%20Oslobo%C4%91enja%20Bb,%20Leskovac&t=&z=15&ie=UTF8&iwloc=&output=embed" 
@@ -186,12 +157,12 @@
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="container footer-inner">
+        <div class="container">
             <p>&copy; 2025 Foto Bata Leskovac. Sva prava zadržana.</p>
         </div>
     </footer>
 
-    <!-- LIGHTBOX -->
+    <!-- LIGHTBOX (Uvećanje slika) -->
     <div class="lightbox" id="lightbox">
         <button class="lightbox-close" id="lightboxClose">×</button>
         <img class="lightbox-img" id="lightboxImg" src="" alt="Uvećana slika">
