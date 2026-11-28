@@ -3,187 +3,164 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Foto Bata Leskovac - profesionalna fotografija. Venčanja, portreti, proslave, komercijalna fotografija.">
-    <meta name="author" content="Foto Bata Leskovac">
-    <title>Foto Bata Leskovac (@fotobataleskovac) • Instagram fotografije</title>
+    <meta name="description" content="Foto Bata Leskovac - profesionalna fotografija. Venčanja, krštenja, rođendani, portreti. Leskovac, Bulevar Oslobođenja Bb.">
+    <title>Foto Bata Leskovac | Profesionalni fotograf</title>
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- ============ GORNJA NAVIGACIJA ============ -->
-    <header class="top-nav">
-        <div class="logo">Foto Bata Leskovac</div>
-        <div class="nav-icons">
-            <span title="Pretraga">🔍</span>
-            <span title="Obaveštenja">❤️</span>
-            <span title="Profil">👤</span>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">Foto Bata <span>Leskovac</span></a>
+            <nav class="nav">
+                <a href="#pocetna">Početna</a>
+                <a href="#o-nama">O nama</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#usluge">Usluge</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Meni">☰</button>
         </div>
     </header>
 
-    <!-- ============ GLAVNI KONTEJNER ============ -->
-    <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="pocetna">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Čuvamo vaše najlepše trenutke</h1>
+            <p>Profesionalna fotografija u Leskovcu. Venčanja, krštenja, rođendani, portreti.</p>
+            <a href="#kontakt" class="btn">Zakažite termin</a>
+        </div>
+    </section>
 
-        <!-- Profil header -->
-        <section class="profile-header">
-            <div class="profile-avatar">
-                <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=300&h=300&fit=crop&crop=face"
-                     alt="Foto Bata Leskovac profilna slika"
-                     data-lightbox="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=800&h=800&fit=crop&crop=face">
-            </div>
-
-            <div class="profile-info">
-                <div class="profile-top-row">
-                    <span class="profile-username">fotobataleskovac</span>
-                    <button class="btn btn-primary" type="button">Prati</button>
-                    <button class="btn" type="button">Poruka</button>
-                    <span class="settings-icon" title="Podešavanja">⚙️</span>
+    <!-- O NAMA / STATISTIKA -->
+    <section class="section about" id="o-nama">
+        <div class="container">
+            <h2 class="section-title">O nama</h2>
+            <p class="section-subtitle">Foto Bata Leskovac – vaš partner za nezaboravne uspomene.</p>
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Godina iskustva</span>
                 </div>
-
-                <div class="profile-stats">
-                    <span><strong>248</strong> objava</span>
-                    <span><strong>1.2k</strong> pratilaca</span>
-                    <span><strong>180</strong> praćenih</span>
+                <div class="stat">
+                    <span class="stat-number">1000+</span>
+                    <span class="stat-label">Uspešnih proslava</span>
                 </div>
-
-                <div class="profile-bio">
-                    <div class="name">Foto Bata Leskovac</div>
-                    <div class="category">Fotograf • Leskovac, Srbija</div>
-                    <p>📸 Profesionalna fotografija<br>
-                       💍 Venčanja · Portreti · Proslave<br>
-                       📩 Zakažite termin u DM</p>
-                    <p class="link-row">
-                        <a href="https://fotobataleskovac.com" class="link" target="_blank" rel="noopener">
-                            fotobataleskovac.com
-                        </a>
-                    </p>
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Venčanja</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">300+</span>
+                    <span class="stat-label">Krštenja</span>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Highlights (priče) -->
-        <section class="highlights">
-            <div class="highlight-item">
-                <div class="highlight-circle">
-                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=150&h=150&fit=crop" alt="Venčanja">
-                </div>
-                <div class="highlight-label">Venčanja</div>
+    <!-- PORTFOLIO -->
+    <section class="section portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <p class="section-subtitle">Izdvajamo neke od naših radova.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="https://placehold.co/600x600/1a1a1a/ffffff?text=Venčanje" alt="Venčanje"></div>
+                <div class="gallery-item"><img src="https://placehold.co/600x600/333333/ffffff?text=Portret" alt="Portret"></div>
+                <div class="gallery-item"><img src="https://placehold.co/600x600/4d4d4d/ffffff?text=Krštenje" alt="Krštenje"></div>
+                <div class="gallery-item"><img src="https://placehold.co/600x600/666666/ffffff?text=Rođendan" alt="Rođendan"></div>
+                <div class="gallery-item"><img src="https://placehold.co/600x600/808080/ffffff?text=Porodica" alt="Porodica"></div>
+                <div class="gallery-item"><img src="https://placehold.co/600x600/999999/ffffff?text=Ljubav" alt="Ljubav"></div>
             </div>
-            <div class="highlight-item">
-                <div class="highlight-circle">
-                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=150&h=150&fit=crop" alt="Portreti">
-                </div>
-                <div class="highlight-label">Portreti</div>
-            </div>
-            <div class="highlight-item">
-                <div class="highlight-circle">
-                    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=150&h=150&fit=crop" alt="Priroda">
-                </div>
-                <div class="highlight-label">Priroda</div>
-            </div>
-            <div class="highlight-item">
-                <div class="highlight-circle">
-                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&h=150&fit=crop" alt="Poslovno">
-                </div>
-                <div class="highlight-label">Poslovno</div>
-            </div>
-            <div class="highlight-item">
-                <div class="highlight-circle">
-                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&h=150&fit=crop" alt="Iza kulisa">
-                </div>
-                <div class="highlight-label">Iza kulisa</div>
-            </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Tabovi -->
-        <nav class="profile-tabs">
-            <button class="tab active" type="button" data-tab="posts">Objave</button>
-            <button class="tab" type="button" data-tab="reels">Reels</button>
-            <button class="tab" type="button" data-tab="tagged">Tagged</button>
-        </nav>
+    <!-- USLUGE -->
+    <section class="section services" id="usluge">
+        <div class="container">
+            <h2 class="section-title">Usluge</h2>
+            <p class="section-subtitle">Prilagođavamo se vašim potrebama.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Venčanja</h3>
+                    <p>Celodnevno praćenje vašeg najlepšeg dana, od priprema do prvog plesa.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Krštenja</h3>
+                    <p>Ovekovečite duhovni trenutak krštenja vašeg deteta.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Rođendani</h3>
+                    <p>Dečiji rođendani i proslave za odrasle – puno emocija i radosti.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Portreti</h3>
+                    <p>Studijski i outdoor portreti za lične i poslovne potrebe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <!-- Grid sa fotografijama -->
-        <section class="grid" id="grid">
-            <div class="grid-item">
-                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=600&fit=crop"
-                     alt="Fotografija 1"
-                     data-lightbox="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&fit=crop"
-                     data-caption="Venčanje u Leskovcu · 2025">
-                <div class="grid-overlay">❤️ 124 &nbsp; 💬 8</div>
+    <!-- RECENZIJE -->
+    <section class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">Reči naših klijenata</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Slike sa našeg venčanja su prosto savršene! Uhvatili ste svaki poseban trenutak."</p>
+                    <span class="testimonial-author">— Jelena i Miloš, mladenci</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Fotografisanje dečijeg rođendana je prošlo besprekorno. Divne uspomene za ceo život."</p>
+                    <span class="testimonial-author">— Porodica Jovanović</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Profesionalizam na najvišem nivou. Slike su isporučene na vreme, izuzetnog kvaliteta."</p>
+                    <span class="testimonial-author">— Ana Marić, zadovoljna klijentkinja</span>
+                </div>
             </div>
-            <div class="grid-item">
-                <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&h=600&fit=crop"
-                     alt="Fotografija 2"
-                     data-lightbox="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&fit=crop"
-                     data-caption="Portret · Studijsko snimanje">
-                <div class="grid-overlay">❤️ 98 &nbsp; 💬 5</div>
-            </div>
-            <div class="grid-item">
-                <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&h=600&fit=crop"
-                     alt="Fotografija 3"
-                     data-lightbox="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1200&fit=crop"
-                     data-caption="Priroda · Pejzaž">
-                <div class="grid-overlay">❤️ 210 &nbsp; 💬 15</div>
-            </div>
-            <div class="grid-item">
-                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=600&h=600&fit=crop"
-                     alt="Fotografija 4"
-                     data-lightbox="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=1200&fit=crop"
-                     data-caption="Poslovni portret">
-                <div class="grid-overlay">❤️ 76 &nbsp; 💬 3</div>
-            </div>
-            <div class="grid-item">
-                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&h=600&fit=crop"
-                     alt="Fotografija 5"
-                     data-lightbox="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1200&fit=crop"
-                     data-caption="Iza kulisa">
-                <div class="grid-overlay">❤️ 156 &nbsp; 💬 11</div>
-            </div>
-            <div class="grid-item">
-                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&h=600&fit=crop"
-                     alt="Fotografija 6"
-                     data-lightbox="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=1200&fit=crop"
-                     data-caption="Portret na otvorenom">
-                <div class="grid-overlay">❤️ 189 &nbsp; 💬 9</div>
-            </div>
-            <div class="grid-item">
-                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600&h=600&fit=crop"
-                     alt="Fotografija 7"
-                     data-lightbox="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=1200&fit=crop"
-                     data-caption="Muški portret">
-                <div class="grid-overlay">❤️ 67 &nbsp; 💬 2</div>
-            </div>
-            <div class="grid-item">
-                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&h=600&fit=crop"
-                     alt="Fotografija 8"
-                     data-lightbox="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=1200&fit=crop"
-                     data-caption="Venčanje · Detalji">
-                <div class="grid-overlay">❤️ 145 &nbsp; 💬 7</div>
-            </div>
-            <div class="grid-item">
-                <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&h=600&fit=crop"
-                     alt="Fotografija 9"
-                     data-lightbox="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=1200&fit=crop"
-                     data-caption="Venčanje · Mlada">
-                <div class="grid-overlay">❤️ 203 &nbsp; 💬 14</div>
-            </div>
-        </section>
+        </div>
+    </section>
 
-    </main>
+    <!-- KONTAKT -->
+    <section class="section contact" id="kontakt">
+        <div class="container">
+            <h2 class="section-title">Kontakt</h2>
+            <p class="section-subtitle">Zakažite termin ili nas pozovite.</p>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p><strong>Telefon:</strong> <a href="tel:+381640201111">064 020 1111</a></p>
+                    <p><strong>Fiksni telefon:</strong> <a href="tel:+38116601607">016 601 607</a></p>
+                    <p><strong>Adresa:</strong> Bulevar Oslobođenja Bb, Leskovac</p>
+                    <p><a href="https://maps.app.goo.gl/6ftbtisEaMV3FqXf7" target="_blank" rel="noopener" class="btn btn-outline">Pogledaj na mapi</a></p>
+                </div>
+                <div class="contact-map">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=Bulevar%20Oslobo%C4%91enja%20Bb,%20Leskovac&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <!-- ============ FOOTER ============ -->
+    <!-- FOOTER -->
     <footer class="footer">
-        <p>© 2025 Foto Bata Leskovac · Sva prava zadržana.</p>
-        <p>
-            Leskovac, Srbija ·
-            <a href="mailto:info@fotobataleskovac.com">info@fotobataleskovac.com</a>
-        </p>
+        <div class="container footer-inner">
+            <p>&copy; 2025 Foto Bata Leskovac. Sva prava zadržana.</p>
+            <p>Izrada sajta: <a href="https://fotobataleskovac.com">fotobataleskovac.com</a></p>
+        </div>
     </footer>
 
-    <!-- ============ LIGHTBOX ============ -->
-    <div class="lightbox" id="lightbox" aria-hidden="true">
-        <button class="lightbox-close" id="lightbox-close" aria-label="Zatvori">×</button>
-        <img class="lightbox-image" id="lightbox-image" src="" alt="Uvećana fotografija">
-        <p class="lightbox-caption" id="lightbox-caption"></p>
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">×</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="Uvećana slika">
     </div>
 
     <script src="script.js"></script>
