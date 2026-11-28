@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    /* ===== LIGHTBOX ===== */
+    /* ===== LIGHTBOX (UVEĆANJE SLIKA) ===== */
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightboxImg');
     const lightboxClose = document.getElementById('lightboxClose');
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
         img.addEventListener('click', () => {
             lightboxImg.src = img.src;
             lightbox.classList.add('active');
-            document.body.style.overflow = 'hidden';
+            document.body.style.overflow = 'hidden'; // Sprečava skrolovanje pozadine
         });
     });
 
@@ -45,5 +45,17 @@ document.addEventListener('DOMContentLoaded', () => {
             document.body.style.overflow = '';
         }
     });
+
+    /* ===== AUTOMATSKI SLIDER ZA RECENZIJE ===== */
+    const testimonials = document.querySelectorAll('.testimonial-card');
+    let currentTestimonial = 0;
+
+    if (testimonials.length > 0) {
+        setInterval(() => {
+            testimonials[currentTestimonial].classList.remove('active');
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            testimonials[currentTestimonial].classList.add('active');
+        }, 6000); // Menja se na svakih 6 sekundi
+    }
 
 });
