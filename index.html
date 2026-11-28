@@ -3,101 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Foto Bata Leskovac | Profesionalni Fotograf</title>
-    <meta name="description" content="Profesionalno fotografisanje i snimanje: Venčanja, mature, rođendani. Leskovac.">
+    <title>Foto Bata Leskovac | Premium Foto Studio</title>
+    <meta name="description" content="Vrhunsko fotografisanje u Leskovcu. Venčanja, mature, portreti, dokumenta. Ovekovečite svoje najlepše trenutke uz Foto Bata.">
+    
+    <!-- Favicon (Zameni sa svojim) -->
     <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts: Inter za čist tekst, Playfair za elegantne naslove, i kurziv za logo -->
+    
+    <!-- Google Fonts: Elegantna tipografija -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome za ikonice -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- NAVIGACIJA -->
-    <header class="header">
+    <header class="header" id="header">
         <div class="container header-inner">
-            <a href="#" class="logo-script">Foto Bata</a>
-            <nav class="nav">
+            <a href="#" class="logo">Foto Bata <span>Leskovac</span></a>
+            
+            <nav class="nav" id="nav">
                 <a href="#pocetna">Početna</a>
-                <a href="#portfolio">Portfolio</a>
                 <a href="#usluge">Usluge</a>
+                <a href="#galerija">Galerija</a>
                 <a href="#kontakt">Kontakt</a>
             </nav>
-            <button class="menu-toggle" id="menuToggle" aria-label="Meni">☰</button>
+            
+            <div class="header-contact">
+                <a href="tel:+381640201111" class="phone-link"><i class="fas fa-phone-alt"></i> 064 020 1111</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Meni"><i class="fas fa-bars"></i></button>
+            </div>
         </div>
     </header>
 
-    <!-- HERO (Glavni deo) -->
+    <!-- HERO SEKCIJA -->
     <section class="hero" id="pocetna">
+        <!-- Zameni URL ispod svojom najboljom fotografijom -->
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=2000&auto=format&fit=crop');"></div>
+        <div class="hero-overlay"></div>
+        
         <div class="container hero-content">
-            <div class="profile-header">
-                <!-- Zameni ovaj placeholder svojom profilnom slikom (logo) -->
-                <div class="profile-pic">
-                    <img src="https://placehold.co/150x150/ffffff/000000?text=Logo" alt="Foto Bata Logo">
-                </div>
-                <div class="profile-info">
-                    <h1 class="username">fotobataleskovac <span class="verified">✓</span></h1>
-                    <div class="stats">
-                        <span><strong>70</strong> objava</span>
-                        <span><strong>984</strong> pratilaca</span>
-                        <span><strong>818</strong> praćenih</span>
-                    </div>
-                    <div class="bio">
-                        <h2 class="name">Foto Bata Leskovac</h2>
-                        <p class="category">Photographer</p>
-                        <p>Profesionalno Fotografisanje i Snimanje<br>Venčanja, Mature, Rođendana... 📸 🎥 🎞️</p>
-                        <p>Brojevi telefona: <a href="tel:+381640201111">064 020 1111</a></p>
-                        <p>📍 Foto Bata, Leskovac</p>
-                    </div>
-                    <div class="profile-actions">
-                        <a href="#kontakt" class="btn btn-primary">Zakaži termin</a>
-                        <a href="https://maps.app.goo.gl/6ftbtisEaMV3FqXf7" target="_blank" class="btn btn-secondary">Lokacija</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Highlights (Kružići ispod profila) -->
-            <div class="highlights">
-                <div class="highlight-item">
-                    <div class="highlight-circle"><span>📸</span></div>
-                    <p>Venčanja</p>
-                </div>
-                <div class="highlight-item">
-                    <div class="highlight-circle"><span>🎓</span></div>
-                    <p>Mature</p>
-                </div>
-                <div class="highlight-item">
-                    <div class="highlight-circle"><span>🎉</span></div>
-                    <p>Rođendani</p>
-                </div>
-                <div class="highlight-item">
-                    <div class="highlight-circle"><span>👤</span></div>
-                    <p>Portreti</p>
-                </div>
-                <div class="highlight-item">
-                    <div class="highlight-circle"><span>📷</span></div>
-                    <p>Pictures</p>
-                </div>
+            <span class="hero-subtitle reveal">Vrhunski Foto Studio u Leskovcu</span>
+            <h1 class="reveal">Ovekovečite vaše <br><em>najlepše trenutke</em></h1>
+            <p class="reveal">Profesionalno fotografisanje i snimanje. Spajamo umetnost, emociju i vrhunski kvalitet kako bismo stvorili savršene uspomene.</p>
+            
+            <div class="hero-buttons reveal">
+                <a href="#galerija" class="btn btn-primary">Pogledajte galeriju</a>
+                <a href="#kontakt" class="btn btn-outline">Kontaktirajte nas</a>
             </div>
         </div>
     </section>
 
-    <!-- PORTFOLIO GRID -->
-    <section class="section portfolio" id="portfolio">
-        <div class="container">
-            <div class="tabs">
-                <span class="tab active">OBJAVE</span>
+    <!-- O NAMA / UVOD -->
+    <section class="section intro">
+        <div class="container intro-inner">
+            <div class="intro-text reveal">
+                <h2 class="section-title">Umetnost kroz <em>objektiv</em></h2>
+                <p>Sa preko dve decenije iskustva, Foto Bata Leskovac je sinonim za kvalitet, eleganciju i posvećenost detaljima. Bilo da se radi o vašem venčanju, maturskoj večeri, ili samo lepom portretu, naš cilj je da svaku fotografiju pretvorimo u remek-delo koje ćete želeti da gledate zauvek.</p>
             </div>
-            
-            <div class="grid-gallery">
-                <!-- Kasnije zameni src sa svojim slikama, npr: src="images/vencanje1.jpg" -->
-                <div class="grid-item"><img src="https://placehold.co/600x600/262626/ffffff?text=Venčanje" alt="Venčanje"></div>
-                <div class="grid-item"><img src="https://placehold.co/600x600/1c1c1c/ffffff?text=Portret" alt="Portret"></div>
-                <div class="grid-item"><img src="https://placehold.co/600x600/333333/ffffff?text=Matura" alt="Matura"></div>
-                <div class="grid-item"><img src="https://placehold.co/600x600/111111/ffffff?text=Rođendan" alt="Rođendan"></div>
-                <div class="grid-item"><img src="https://placehold.co/600x600/2c2c2c/ffffff?text=Detalji" alt="Detalji"></div>
-                <div class="grid-item"><img src="https://placehold.co/600x600/3a3a3a/ffffff?text=Iza+Kulisa" alt="Iza kulisa"></div>
+            <div class="intro-image reveal">
+                <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?q=80&w=800&auto=format&fit=crop" alt="Fotograf u akciji">
             </div>
         </div>
     </section>
@@ -105,19 +74,148 @@
     <!-- USLUGE -->
     <section class="section services" id="usluge">
         <div class="container">
-            <h2 class="section-title">Profesionalne Usluge</h2>
+            <div class="section-header reveal">
+                <h2 class="section-title">Naše <em>usluge</em></h2>
+                <p>Prilagođavamo se vašim željama uz vrhunski profesionalizam.</p>
+            </div>
+
             <div class="services-grid">
-                <div class="service-card">
-                    <h3>Venčanja</h3>
-                    <p>Celodnevno fotografisanje i snimanje. Od priprema do zadnjeg plesa, beležimo svaku emociju.</p>
+                <!-- Usluga 1 -->
+                <div class="service-card reveal">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600&auto=format&fit=crop" alt="Profesionalno fotografisanje">
+                    </div>
+                    <div class="service-info">
+                        <h3>Profesionalno fotografisanje</h3>
+                        <p>Venčanja, mature, rođendani i sve vrste proslava. Celodnevno praćenje i vrhunska obrada.</p>
+                        <a href="#kontakt" class="service-link">Zakaži termin <i class="fas fa-arrow-right"></i></a>
+                    </div>
                 </div>
-                <div class="service-card">
-                    <h3>Mature</h3>
-                    <p>Profesionalni portreti i grupne fotografije za maturante. Dolazak na lokaciju po dogovoru.</p>
+                <!-- Usluga 2 -->
+                <div class="service-card reveal">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?q=80&w=600&auto=format&fit=crop" alt="Fotografisanje za dokumenta">
+                    </div>
+                    <div class="service-info">
+                        <h3>Fotografisanje za dokumenta</h3>
+                        <p>Brzo i profesionalno slikanje za lične karte, pasoše, vize i sve ostale potrebe.</p>
+                        <a href="#kontakt" class="service-link">Zakaži termin <i class="fas fa-arrow-right"></i></a>
+                    </div>
                 </div>
-                <div class="service-card">
-                    <h3>Rođendani</h3>
-                    <p>Dečije proslave, punoletstva i rođendani. Uhvatite radost i smeh u najboljem svetlu.</p>
+                <!-- Usluga 3 -->
+                <div class="service-card reveal">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?q=80&w=600&auto=format&fit=crop" alt="Slikanje sa Deda Mrazom">
+                    </div>
+                    <div class="service-info">
+                        <h3>Slikanje sa Deda Mrazom</h3>
+                        <p>Specijalna praznična atmosfera tokom decembra. Magične uspomene za najmlađe.</p>
+                        <a href="#kontakt" class="service-link">Zakaži termin <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Usluga 4 -->
+                <div class="service-card reveal">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=600&auto=format&fit=crop" alt="Porodično fotografisanje">
+                    </div>
+                    <div class="service-info">
+                        <h3>Porodično fotografisanje</h3>
+                        <p>Topli, iskreni i emotivni portreti cele porodice u studiju ili na otvorenom.</p>
+                        <a href="#kontakt" class="service-link">Zakaži termin <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Usluga 5 -->
+                <div class="service-card reveal">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=80&w=600&auto=format&fit=crop" alt="Dečije fotografisanje">
+                    </div>
+                    <div class="service-info">
+                        <h3>Dečije fotografisanje</h3>
+                        <p>Ovekovečite osmeh i bezbrižno detinjstvo vaših mališana uz puno strpljenja i igre.</p>
+                        <a href="#kontakt" class="service-link">Zakaži termin <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Usluga 6 -->
+                <div class="service-card reveal">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=600&auto=format&fit=crop" alt="Proslave i događaji">
+                    </div>
+                    <div class="service-info">
+                        <h3>Proslave i događaji</h3>
+                        <p>Praćenje korporativnih događaja, seminara, žurki i svih važnih poslovnih trenutaka.</p>
+                        <a href="#kontakt" class="service-link">Zakaži termin <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Usluga 7 -->
+                <div class="service-card reveal">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?q=80&w=600&auto=format&fit=crop" alt="Izrada fotografija">
+                    </div>
+                    <div class="service-info">
+                        <h3>Izrada fotografija</h3>
+                        <p>Visokokvalitetna izrada slika za ramove, foto-knjige i poklon pakete.</p>
+                        <a href="#kontakt" class="service-link">Saznaj više <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Usluga 8 -->
+                <div class="service-card reveal">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=600&auto=format&fit=crop" alt="Štampanje i razvijanje">
+                    </div>
+                    <div class="service-info">
+                        <h3>Štampanje i razvijanje</h3>
+                        <p>Klasično razvijanje filmova i digitalna štampa najvišeg kvaliteta.</p>
+                        <a href="#kontakt" class="service-link">Saznaj više <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Usluga 9 -->
+                <div class="service-card reveal">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=600&auto=format&fit=crop" alt="Ostale usluge">
+                    </div>
+                    <div class="service-info">
+                        <h3>Ostale fotografske usluge</h3>
+                        <p>Snimanje spotova, komercijalna fotografija, restauracija starih slika i dr.</p>
+                        <a href="#kontakt" class="service-link">Saznaj više <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIJA -->
+    <section class="section gallery-section" id="galerija">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Naš <em>portfolio</em></h2>
+                <p>Izdvajamo neke od najlepših trenutaka koje smo ovekovečili.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Zameni slike svojim radovima -->
+                <div class="gallery-item reveal" onclick="openLightbox('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200')">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600" alt="Venčanje">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200')">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600" alt="Portret">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox('https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200')">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600" alt="Model">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox('https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1200')">
+                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=600" alt="Porodica">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox('https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=1200')">
+                    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=600" alt="Mladenci">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1200')">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=600" alt="Muški portret">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
                 </div>
             </div>
         </div>
@@ -126,46 +224,131 @@
     <!-- KONTAKT -->
     <section class="section contact" id="kontakt">
         <div class="container">
-            <h2 class="section-title">Kontaktirajte nas</h2>
-            <div class="contact-wrapper">
-                <div class="contact-info">
-                    <p class="contact-item">
-                        <span class="label">Mobilni:</span>
-                        <a href="tel:+381640201111">064 020 1111</a>
-                    </p>
-                    <p class="contact-item">
-                        <span class="label">Fiksni:</span>
-                        <a href="tel:+38116601607">016 601 607</a>
-                    </p>
-                    <p class="contact-item">
-                        <span class="label">Adresa:</span>
-                        <span>Bulevar Oslobođenja Bb, Leskovac</span>
-                    </p>
-                    <p class="contact-item">
-                        <a href="https://maps.app.goo.gl/6ftbtisEaMV3FqXf7" target="_blank" class="btn btn-primary mt-20">Otvori u Google Mapama</a>
-                    </p>
+            <div class="contact-inner">
+                
+                <div class="contact-info reveal">
+                    <h2 class="section-title">Stupite u <em>kontakt</em></h2>
+                    <p>Zakažite termin, postavite pitanje ili nas posetite. Tu smo za vas.</p>
+                    
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Adresa</strong><br>
+                                Bulevar Oslobođenja Bb, Leskovac
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Radno vreme</strong><br>
+                                Pon - Pet: 09:00 - 20:00<br>
+                                Subota: 10:00 - 15:00
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Telefoni</strong><br>
+                                <a href="tel:+381640201111">064 020 1111 (Mobilni)</a><br>
+                                <a href="tel:+38116601607">016 601 607 (Fiksni)</a>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="social-buttons">
+                        <a href="https://facebook.com/fotobataleskovac" target="_blank" class="social-btn fb"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="https://instagram.com/fotobataleskovac" target="_blank" class="social-btn ig"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="viber://chat?number=%2B381640201111" class="social-btn viber"><i class="fab fa-viber"></i> Viber</a>
+                        <a href="https://wa.me/381640201111" target="_blank" class="social-btn wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    </div>
                 </div>
-                <div class="contact-map">
-                    <iframe 
-                        src="https://maps.google.com/maps?q=Bulevar%20Oslobo%C4%91enja%20Bb,%20Leskovac&t=&z=15&ie=UTF8&iwloc=&output=embed" 
-                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
-                    </iframe>
+
+                <div class="contact-form-wrapper reveal">
+                    <form class="contact-form" action="#" onsubmit="event.preventDefault(); alert('Hvala vam! Vaša poruka je uspešno poslata. Odgovorićemo vam u najkraćem roku.'); this.reset();">
+                        <h3>Pošaljite nam poruku</h3>
+                        
+                        <div class="form-group">
+                            <label for="name">Ime i prezime</label>
+                            <input type="text" id="name" required placeholder="Vaše ime">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail adresa</label>
+                            <input type="email" id="email" required placeholder="vasa@adresa.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Broj telefona</label>
+                            <input type="tel" id="phone" required placeholder="Vaš broj telefona">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Poruka</label>
+                            <textarea id="message" rows="4" required placeholder="Opišite nam šta vam je potrebno..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-100">Pošalji poruku</button>
+                    </form>
                 </div>
+
             </div>
         </div>
     </section>
 
+    <!-- MAPA -->
+    <div class="map-container reveal">
+        <iframe 
+            src="https://maps.google.com/maps?q=Bulevar%20Oslobo%C4%91enja%20Bb,%20Leskovac&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="container">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4 class="footer-logo">Foto Bata <span>Leskovac</span></h4>
+                <p>Vrhunska fotografska umetnost i posvećenost detaljima. Ovekovečite svoje najlepše trenutke sa nama.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Brzi linkovi</h4>
+                <ul>
+                    <li><a href="#pocetna">Početna</a></li>
+                    <li><a href="#usluge">Usluge</a></li>
+                    <li><a href="#galerija">Galerija</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Bulevar Oslobođenja Bb</li>
+                    <li><i class="fas fa-phone"></i> 064 020 1111</li>
+                    <li><i class="fas fa-envelope"></i> info@fotobataleskovac.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
             <p>&copy; 2025 Foto Bata Leskovac. Sva prava zadržana.</p>
         </div>
     </footer>
 
-    <!-- LIGHTBOX (Uvećanje slika) -->
+    <!-- FLOATING DUGMAD -->
+    <a href="https://wa.me/381640201111" class="floating-wa" target="_blank" title="Kontaktirajte nas na WhatsApp-u">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <button class="back-to-top" id="backToTop" title="Povratak na vrh">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- LIGHTBOX -->
     <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" id="lightboxClose">×</button>
-        <img class="lightbox-img" id="lightboxImg" src="" alt="Uvećana slika">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="Uvećana slika">
     </div>
 
     <script src="script.js"></script>
