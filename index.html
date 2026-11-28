@@ -6,134 +6,20 @@
     <title>Foto Bata Leskovac | Profesionalni Fotograf</title>
     <meta name="description" content="Foto Bata Leskovac - profesionalno fotografisanje. Venčanja, krštenja, rođendani, portreti. Leskovac, Bulevar Oslobođenja Bb.">
     
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
-    
-    <!-- FontAwesome za ikonice -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <style>
-        /* ===== OSNOVA ===== */
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        :root {
-            --primary: #1a1a1a;
-            --accent: #c9a227; /* Zlatna */
-            --text: #333;
-            --text-light: #777;
-            --bg-light: #fafafa;
-            --white: #ffffff;
-            --font-heading: 'Playfair Display', serif;
-            --font-body: 'Montserrat', sans-serif;
-        }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: var(--font-body);
-            color: var(--text);
-            background-color: var(--white);
-            line-height: 1.7;
-            -webkit-font-smoothing: antialiased;
-        }
-        a { text-decoration: none; color: inherit; }
-        img { max-width: 100%; display: block; }
-        ul { list-style: none; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .section { padding: 100px 0; }
-        .section-title { font-family: var(--font-heading); font-size: 2.8rem; text-align: center; color: var(--primary); margin-bottom: 20px; }
-        .section-subtitle { text-align: center; color: var(--text-light); font-size: 1.1rem; margin-bottom: 60px; max-width: 600px; margin-left: auto; margin-right: auto; }
-
-        /* ===== HEADER ===== */
-        .header { position: fixed; top: 0; left: 0; width: 100%; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); box-shadow: 0 1px 10px rgba(0,0,0,0.05); z-index: 1000; }
-        .header-inner { display: flex; align-items: center; justify-content: space-between; height: 80px; }
-        .logo { font-family: var(--font-heading); font-size: 26px; font-weight: 700; color: var(--primary); }
-        .logo span { color: var(--accent); font-style: italic; }
-        .nav { display: flex; gap: 30px; }
-        .nav a { font-size: 14px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: var(--text); transition: color 0.3s; position: relative; }
-        .nav a:hover { color: var(--accent); }
-        .menu-toggle { display: none; background: none; border: none; font-size: 24px; cursor: pointer; color: var(--primary); }
-
-        /* ===== HERO ===== */
-        .hero { height: 100vh; min-height: 600px; background: url('https://placehold.co/1920x1080/1a1a1a/ffffff?text=Hero+Fotografija') center/cover no-repeat; position: relative; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white); }
-        .hero-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.5); }
-        .hero-content { position: relative; z-index: 1; max-width: 800px; padding: 0 20px; }
-        .hero-content h1 { font-family: var(--font-heading); font-size: clamp(2.5rem, 6vw, 4.5rem); margin-bottom: 20px; line-height: 1.1; }
-        .hero-content p { font-size: 1.2rem; margin-bottom: 40px; opacity: 0.9; font-weight: 300; }
-        .btn { display: inline-block; padding: 16px 40px; background: var(--accent); color: var(--primary); font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; border: 1px solid var(--accent); transition: all 0.3s; }
-        .btn:hover { background: transparent; color: var(--accent); }
-
-        /* ===== STATISTIKA ===== */
-        .stats { background: var(--bg-light); padding: 80px 0; }
-        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; text-align: center; }
-        .stat-number { font-family: var(--font-heading); font-size: 3.5rem; font-weight: 700; color: var(--accent); line-height: 1; }
-        .stat-label { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-light); font-weight: 600; margin-top: 10px; }
-
-        /* ===== GALERIJA ===== */
-        .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
-        .gallery-item { position: relative; overflow: hidden; cursor: pointer; aspect-ratio: 1 / 1; }
-        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
-        .gallery-item:hover img { transform: scale(1.05); }
-
-        /* ===== USLUGE ===== */
-        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
-        .service-card { background: var(--white); border: 1px solid #eee; padding: 40px 30px; text-align: center; transition: transform 0.3s, box-shadow 0.3s; }
-        .service-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
-        .service-card i { font-size: 40px; color: var(--accent); margin-bottom: 20px; }
-        .service-card h3 { font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 10px; }
-        .service-card p { color: var(--text-light); font-size: 0.95rem; }
-
-        /* ===== RECENZIJE ===== */
-        .testimonials { background: var(--bg-light); }
-        .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
-        .testimonial-card { background: var(--white); padding: 30px; border-left: 4px solid var(--accent); }
-        .testimonial-card p { font-style: italic; margin-bottom: 20px; }
-        .testimonial-author { font-weight: 600; font-size: 0.9rem; color: var(--text-light); }
-
-        /* ===== KONTAKT ===== */
-        .contact-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
-        .contact-info p { margin-bottom: 20px; font-size: 1.1rem; }
-        .contact-info i { color: var(--accent); width: 25px; }
-        .contact-map iframe { width: 100%; height: 350px; border: none; border-radius: 8px; }
-
-        /* ===== FOOTER ===== */
-        .footer { background: var(--primary); color: rgba(255,255,255,0.7); padding: 40px 0; text-align: center; font-size: 0.9rem; }
-        .footer a { color: var(--accent); }
-
-        /* ===== LIGHTBOX ===== */
-        .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 2000; align-items: center; justify-content: center; }
-        .lightbox.active { display: flex; }
-        .lightbox img { max-width: 90vw; max-height: 85vh; }
-        .lightbox-close { position: absolute; top: 20px; right: 30px; font-size: 40px; color: #fff; cursor: pointer; }
-
-        /* ===== RESPONZIVNOST ===== */
-        @media (max-width: 992px) {
-            .stats-grid { grid-template-columns: repeat(2, 1fr); }
-            .services-grid { grid-template-columns: repeat(2, 1fr); }
-            .testimonials-grid { grid-template-columns: 1fr; }
-            .contact-wrapper { grid-template-columns: 1fr; }
-        }
-        @media (max-width: 768px) {
-            .nav { display: none; position: absolute; top: 80px; left: 0; width: 100%; background: var(--white); flex-direction: column; padding: 20px; box-shadow: 0 5px 10px rgba(0,0,0,0.1); }
-            .nav.open { display: flex; }
-            .nav a { padding: 10px 0; border-bottom: 1px solid #eee; }
-            .menu-toggle { display: block; }
-            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
-            .section { padding: 60px 0; }
-            .section-title { font-size: 2rem; }
-        }
-        @media (max-width: 480px) {
-            .gallery-grid { grid-template-columns: 1fr; }
-            .stats-grid { grid-template-columns: 1fr; }
-            .services-grid { grid-template-columns: 1fr; }
-        }
-    </style>
+    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- HEADER -->
     <header class="header">
         <div class="container header-inner">
-            <a href="#" class="logo">Foto Bata <span>Leskovac</span></a>
+            <!-- OVDE JE PROMENJEN LOGO U OBIČAN TEKST -->
+            <a href="#" class="logo">Foto Bata Leskovac</a>
             <nav class="nav" id="nav">
                 <a href="#pocetna">Početna</a>
                 <a href="#o-nama">O nama</a>
@@ -185,7 +71,7 @@
             <h2 class="section-title">Naše fotografije</h2>
             <p class="section-subtitle">Izdvajamo neke od najlepših trenutaka koje smo ovekovečili.</p>
             <div class="gallery-grid">
-                <!-- Zameni src sa svojim slikama, npr: src="images/vencanje.jpg" -->
+                <!-- OVDE MENJAŠ SLIKE (Pogledaj uputstvo ispod) -->
                 <div class="gallery-item" onclick="openLightbox('https://placehold.co/1200x1200/333/fff?text=Slika+1')">
                     <img src="https://placehold.co/600x600/333/fff?text=Slika+1" alt="Fotografija 1">
                 </div>
@@ -302,33 +188,6 @@
         <img id="lightbox-img" src="" alt="Uvećana slika">
     </div>
 
-    <script>
-        // Mobilni meni
-        const menuToggle = document.getElementById('menuToggle');
-        const nav = document.getElementById('nav');
-        menuToggle.addEventListener('click', () => { nav.classList.toggle('open'); });
-        document.querySelectorAll('.nav a').forEach(link => {
-            link.addEventListener('click', () => { nav.classList.remove('open'); });
-        });
-
-        // Lightbox
-        const lightbox = document.getElementById('lightbox');
-        const lightboxImg = document.getElementById('lightbox-img');
-        function openLightbox(src) {
-            lightboxImg.src = src;
-            lightbox.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-        function closeLightbox() {
-            lightbox.classList.remove('active');
-            document.body.style.overflow = '';
-        }
-        lightbox.addEventListener('click', (e) => {
-            if (e.target === lightbox) closeLightbox();
-        });
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && lightbox.classList.contains('active')) closeLightbox();
-        });
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
