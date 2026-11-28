@@ -1,49 +1,49 @@
-/* ============================================================
-   FOTO BATA LESKOVAC — Interaktivnost
-   ============================================================ */
-
 document.addEventListener('DOMContentLoaded', () => {
 
-    /* ---------- LIGHTBOX ---------- */
-    const lightbox        = document.getElementById('lightbox');
-    const lightboxImage   = document.getElementById('lightbox-image');
-    const lightboxCaption = document.getElementById('lightbox-caption');
-    const lightboxClose   = document.getElementById('lightbox-close');
+    /* ===== MOBILNI MENI ===== */
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.querySelector('.nav');
 
-    document.querySelectorAll('img[data-lightbox]').forEach(img => {
-        img.style.cursor = 'pointer';
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            nav.classList.toggle('open');
+        });
+    }
+
+    /* ===== LIGHTBOX ===== */
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    document.querySelectorAll('.gallery-item img').forEach(img => {
         img.addEventListener('click', () => {
-            lightboxImage.src = img.dataset.lightbox;
-            lightboxCaption.textContent = img.dataset.caption || img.alt || '';
+            lightboxImg.src = img.src;
             lightbox.classList.add('active');
-            lightbox.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';
         });
     });
 
-    lightboxClose.addEventListener('click', closeLightbox);
-
-    lightbox.addEventListener('click', e => {
-        if (e.target === lightbox) closeLightbox();
-    });
-
-    document.addEventListener('keydown', e => {
-        if (e.key === 'Escape') closeLightbox();
-    });
-
-    function closeLightbox() {
-        lightbox.classList.remove('active');
-        lightbox.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
+    if (lightboxClose) {
+        lightboxClose.addEventListener('click', () => {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        });
     }
 
-    /* ---------- TABOVI ---------- */
-    const tabs = document.querySelectorAll('.tab');
-    tabs.forEach(tab => {
-        tab.addEventListener('click', () => {
-            tabs.forEach(t => t.classList.remove('active'));
-            tab.classList.add('active');
+    if (lightbox) {
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
         });
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        }
     });
 
 });
